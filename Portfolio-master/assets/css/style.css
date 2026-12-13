@@ -244,3 +244,9 @@ footer strong { color: var(--accent); }
   .stats { grid-template-columns: 1fr; }
   .btn.ghost { margin: .8rem 0 0; }
 }
+
+.proj code {
+  font-family: Consolas, "Courier New", monospace; font-size: .85em;
+  background: rgba(225, 29, 42, .12); color: var(--accent);
+  padding: .1rem .4rem; border-radius: 5px;
+}
