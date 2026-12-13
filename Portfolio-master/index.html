@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lerato Magoro | QA Automation Engineer & Frontend Developer</title>
+  <meta name="description" content="Lerato Magoro: QA/Automation Engineer and Frontend Developer based in Johannesburg. Cypress, Selenium, Playwright, JavaScript, Python, Salesforce.">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container">
+      <a href="#home" class="logo" aria-label="Home">LM</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark theme"><i class="bi bi-circle-half"></i></button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <canvas id="network"></canvas>
+
+    <div class="container">
+      <div>
+        <h1>
+          Hi,<br>
+          I'm <span class="name">Lerato</span><br>
+          <span class="role"><span id="typed">QA Automation Engineer</span><span class="caret"></span></span>
+        </h1>
+        <p class="lead">I build reliable, user-friendly web applications and the automated test suites that keep them that way, using Cypress, Selenium, Playwright, JavaScript and Python.</p>
+        <a href="#contact" class="btn">Contact</a>
+        <a href="#projects" class="btn ghost">View my work</a>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo">
+          <img src="assets/img/profile.png" alt="Portrait of Lerato Magoro">
+        </div>
+      </div>
+    </div>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/lerato-magoro-1999lm" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Lerato00" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://stackoverflow.com/users/22865715/lerato-magoro" target="_blank" rel="noopener" aria-label="Stack Overflow"><i class="bi bi-stack-overflow"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="block alt" id="about">
+    <div class="container about-grid">
+      <div class="about-img reveal">
+        <img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211168/WhatsApp_Image_2025-03-17_at_12.49.40_PM_ni6olo.jpg" alt="Lerato Magoro">
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">About me</span>
+        <h2 class="title">QA/Automation Engineer &amp; Frontend Developer</h2>
+        <p>QA/Automation Engineer and Frontend Developer with 2+ years of experience delivering high-quality software. I work across test automation (Cypress, Selenium, Playwright), modern frontend frameworks (Angular, Vue.js) and Python backends (Flask, Django). I have also built AI-powered solutions with TensorFlow and YOLO v8 and customised Salesforce with Apex and Flows.</p>
+        <p>I'm a Computer Systems Engineering graduate who is comfortable in Agile teams. Combining development with quality assurance lets me build applications that are both robust and pleasant to use.</p>
+
+        <div class="facts">
+          <div><strong>City:</strong><span>Johannesburg</span></div>
+          <div><strong>Phone:</strong><span>071 444 3153</span></div>
+          <div><strong>Email:</strong><span>leratomagoro2018@gmail.com</span></div>
+          <div><strong>Freelance:</strong><span>Available</span></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b data-count="4">0</b><small>Companies</small></div>
+          <div class="stat"><b data-count="5">0</b><small>Projects</small></div>
+          <div class="stat"><b data-count="900" data-suffix="+">0</b><small>Hours of experience</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="block" id="skills">
+    <div class="container">
+      <span class="eyebrow reveal">What I do</span>
+      <h2 class="title reveal">Skills</h2>
+      <p class="sub reveal">Test automation, web development and quality assurance with modern frameworks and tools.</p>
+
+      <div class="skill-grid">
+        <div class="skill-card reveal">
+          <i class="bi bi-bug head"></i>
+          <h3>Test Automation &amp; QA</h3>
+          <div class="chips"><span class="chip">Cypress</span><span class="chip">Selenium</span><span class="chip">Playwright</span><span class="chip">Manual testing</span><span class="chip">Regression</span><span class="chip">Defect tracking</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <i class="bi bi-code-slash head"></i>
+          <h3>Frontend Development</h3>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Angular</span><span class="chip">Vue.js</span><span class="chip">Responsive design</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <i class="bi bi-hdd-stack head"></i>
+          <h3>Backend &amp; AI</h3>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Django</span><span class="chip">REST APIs</span><span class="chip">TensorFlow</span><span class="chip">YOLO v8</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <i class="bi bi-cloud head"></i>
+          <h3>Salesforce &amp; Tools</h3>
+          <div class="chips"><span class="chip">Apex</span><span class="chip">Flows</span><span class="chip">Git / GitHub</span><span class="chip">JIRA</span><span class="chip">Agile / Scrum</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section class="block alt" id="resume">
+    <div class="container">
+      <span class="eyebrow reveal">My journey</span>
+      <h2 class="title reveal">Resume</h2>
+      <p class="sub reveal">Innovative QA/Automation Engineer &amp; Frontend Developer focused on software quality and seamless user experiences.</p>
+
+      <div class="resume-grid">
+        <div class="reveal">
+          <h3><i class="bi bi-briefcase"></i> Experience</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <h4>QA &amp; Automation Engineer</h4>
+              <div class="meta">Aug 2024 – Dec 2025</div>
+              <div class="org">Quarphix · Contract</div>
+              <ul>
+                <li>Performed manual and automated testing of the Squadex web application, finding and resolving critical defects.</li>
+                <li>Built reusable Cypress automation scripts to streamline testing and maintain quality.</li>
+                <li>Optimised the platform for faster hiring, candidate tracking and recruiter productivity.</li>
+                <li>Developed Salesforce applications, including a custom intern tracker using Apex and Flows.</li>
+              </ul>
+            </div>
+            <div class="t-item">
+              <h4>Frontend Developer</h4>
+              <div class="meta">Jul 2022 – Jun 2023</div>
+              <div class="org">TUT 4IR Lab · Internship</div>
+              <ul>
+                <li>Developed responsive websites using HTML, CSS and JavaScript.</li>
+                <li>Built AI applications with TensorFlow (flower image generator) and YOLO v8 (face mask detection).</li>
+                <li>Integrated Flask/Django backends with scalable REST APIs.</li>
+                <li>Collaborated with cross-functional teams to deploy full-stack AI/ML applications.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h3><i class="bi bi-mortarboard"></i> Education</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <h4>ND: Computer Systems Engineering</h4>
+              <div class="meta">2019 – 2023</div>
+              <div class="org">Tshwane University of Technology</div>
+            </div>
+            <div class="t-item">
+              <h4>Grade 12 (National Senior Certificate)</h4>
+              <div class="meta">2013 – 2017</div>
+              <div class="org">Malekutu High School</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="block" id="projects">
+    <div class="container">
+      <span class="eyebrow reveal">Portfolio</span>
+      <h2 class="title reveal">Projects</h2>
+      <p class="sub reveal">A selection of work across test automation, web development and AI: from production web apps to machine-learning prototypes.</p>
+
+      <div class="proj-grid">
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211838/Screenshot_2025-03-14_115611_fnup9z.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211838/Screenshot_2025-03-14_115611_fnup9z.png" alt="Quarphix Tracking App"></a>
+          <div class="body"><span class="tag">Web App</span><h4>Quarphix Tracking App</h4><p>Real-time tracking, workflow optimisation and a productivity boost for teams.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211885/Screenshot_2025-03-17_221002_ilo7f0.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211885/Screenshot_2025-03-17_221002_ilo7f0.png" alt="Dolly & Sabby Poultry Farm website"></a>
+          <div class="body"><span class="tag">Website</span><h4>Dolly &amp; Sabby Poultry Farm</h4><p>A modern site showcasing premium poultry products and simplifying orders.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211984/Screenshot_2025-03-17_141749_oqisgb.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747211984/Screenshot_2025-03-17_141749_oqisgb.png" alt="AI Flower Generator"></a>
+          <div class="body"><span class="tag">AI · TensorFlow</span><h4>AI Flower Generator</h4><p>An AI-powered platform for creating unique, customisable digital flower designs.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212069/Screenshot_16_xmkpi3.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212069/Screenshot_16_xmkpi3.png" alt="Face Mask Detection"></a>
+          <div class="body"><span class="tag">AI · YOLO v8</span><h4>Face Mask Detection</h4><p>Computer-vision system that detects face-mask usage to promote safety in public spaces.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212120/Screenshot_2025-03-17_215316_hqg1ta.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212120/Screenshot_2025-03-17_215316_hqg1ta.png" alt="Online Voting App"></a>
+          <div class="body"><span class="tag">Web App</span><h4>Online Voting App</h4><p>A secure and simple way to cast your vote online.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212027/Screenshot_2025-03-14_121659_mmbnjm.png"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212027/Screenshot_2025-03-14_121659_mmbnjm.png" alt="Blog"></a>
+          <div class="body"><span class="tag">Website</span><h4>Blog</h4><p>Insights, updates and stories on a variety of topics.</p></div>
+        </article>
+        <article class="proj reveal">
+          <a class="thumb glightbox" href="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212164/pexels-lalorosas-907489_q4u7px.jpg"><img src="https://res.cloudinary.com/dq4ve5xer/image/upload/v1747212164/pexels-lalorosas-907489_q4u7px.jpg" alt="Calculator"></a>
+          <div class="body"><span class="tag">JavaScript</span><h4>Calculator</h4><p>A simple, efficient tool for quick calculations.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="block alt" id="contact">
+    <div class="container">
+      <span class="eyebrow reveal">Get in touch</span>
+      <h2 class="title reveal">Contact</h2>
+      <p class="sub reveal">Open to QA, automation and frontend roles, as well as freelance projects. Let's talk.</p>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="info"><i class="bi bi-geo-alt"></i><div><h4>Location</h4><p>Grand Central Towers, 5 Diagonal St, Midrand</p></div></div>
+          <div class="info"><i class="bi bi-telephone"></i><div><h4>Phone</h4><p><a href="tel:+27714443153">071 444 3153</a></p></div></div>
+          <div class="info"><i class="bi bi-envelope"></i><div><h4>Email</h4><p><a href="mailto:leratomagoro2018@gmail.com">leratomagoro2018@gmail.com</a></p></div></div>
+          <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.3288224939935!2d28.12650807570856!3d-26.000176659115166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95739556c678a3%3A0x30875c5b8d59a041!2sGrand%20Central%20Towers%2C%20Midrand%2C%200168!5e0!3m2!1sen!2sza!4v1715663260512!5m2!1sen!2sza" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe>
+          </div>
+        </div>
+
+        <form id="contactForm" class="reveal">
+          <div class="row2">
+            <div><label for="name">Your name</label><input id="name" required></div>
+            <div><label for="email">Your email</label><input id="email" type="email" required></div>
+          </div>
+          <label for="subject">Subject</label><input id="subject" required>
+          <label for="message">Message</label><textarea id="message" rows="6" required></textarea>
+          <button type="submit" class="btn">Send message <i class="bi bi-send"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> <strong>Lerato Magoro</strong>. All rights reserved.</div>
+  </footer>
+
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script>
+    /* ---------- Particle network background ---------- */
+    (function () {
+      const canvas = document.getElementById('network');
+      const ctx = canvas.getContext('2d');
+      let w, h, pts = [];
+      const mouse = { x: -9999, y: -9999 };
+      const LINK = 140;
+
+      function resize() {
+        const dpr = window.devicePixelRatio || 1;
+        w = canvas.offsetWidth; h = canvas.offsetHeight;
+        canvas.width = w * dpr; canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(120, Math.floor((w * h) / 12000));
+        pts = Array.from({ length: count }, () => ({
+          x: Math.random() * w, y: Math.random() * h,
+          vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4
+        }));
+      }
+
+      function draw() {
+        const rgb = getComputedStyle(document.body).getPropertyValue('--particle').trim();
+        ctx.clearRect(0, 0, w, h);
+        for (const p of pts) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+        }
+        for (let i = 0; i < pts.length; i++) {
+          const a = pts[i];
+          for (let j = i + 1; j < pts.length; j++) {
+            const b = pts[j];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            if (d < LINK) {
+              ctx.strokeStyle = `rgba(${rgb},${(1 - d / LINK) * .35})`;
+              ctx.lineWidth = .7;
+              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+            }
+          }
+          const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+          if (dm < 180) {
+            ctx.strokeStyle = `rgba(225,29,42,${(1 - dm / 180) * .7})`;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+          }
+          ctx.fillStyle = `rgba(${rgb},.8)`;
+          ctx.beginPath(); ctx.arc(a.x, a.y, 1.6, 0, Math.PI * 2); ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      }
+
+      const hero = document.querySelector('.hero');
+      hero.addEventListener('mousemove', e => {
+        const r = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+      });
+      hero.addEventListener('mouseleave', () => { mouse.x = mouse.y = -9999; });
+      window.addEventListener('resize', resize);
+      resize(); draw();
+    })();
+
+    /* ---------- Typing effect ---------- */
+    (function () {
+      const roles = ['QA Automation Engineer', 'Frontend Developer', 'Software Tester', 'Web Developer'];
+      const el = document.getElementById('typed');
+      let r = 0, c = roles[0].length, deleting = true;
+      function tick() {
+        const word = roles[r];
+        c += deleting ? -1 : 1;
+        el.textContent = word.slice(0, c);
+        let delay = deleting ? 45 : 90;
+        if (!deleting && c === word.length) { deleting = true; delay = 2000; }
+        else if (deleting && c === 0) { deleting = false; r = (r + 1) % roles.length; delay = 400; }
+        setTimeout(tick, delay);
+      }
+      setTimeout(tick, 2200);
+    })();
+
+    /* ---------- Theme toggle ---------- */
+    const themeBtn = document.getElementById('themeBtn');
+    if (localStorage.getItem('theme') === 'light') document.body.classList.add('light');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      localStorage.setItem('theme', document.body.classList.contains('light') ? 'light' : 'dark');
+    });
+
+    /* ---------- Mobile menu ---------- */
+    const navLinks = document.getElementById('navLinks');
+    document.getElementById('menuBtn').addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    /* ---------- Active nav link on scroll ---------- */
+    const sections = [...document.querySelectorAll('section[id]')];
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY + 120;
+      let current = sections[0].id;
+      sections.forEach(s => { if (s.offsetTop <= y) current = s.id; });
+      navLinks.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+      toTop.classList.toggle('show', window.scrollY > 500);
+    });
+
+    /* ---------- Reveal + counters ---------- */
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        en.target.querySelectorAll('[data-count]').forEach(n => {
+          const end = +n.dataset.count, suffix = n.dataset.suffix || '';
+          const start = performance.now();
+          (function step(t) {
+            const k = Math.min(1, (t - start) / 1200);
+            n.textContent = Math.round(end * k) + (k === 1 ? suffix : '');
+            if (k < 1) requestAnimationFrame(step);
+          })(start);
+        });
+        io.unobserve(en.target);
+      });
+    }, { threshold: .15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    /* ---------- Contact form (opens the visitor's email app) ---------- */
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value;
+      const body = `${v('message')}\n\n— ${v('name')} (${v('email')})`;
+      window.location.href = `mailto:leratomagoro2018@gmail.com?subject=${encodeURIComponent(v('subject'))}&body=${encodeURIComponent(body)}`;
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    GLightbox({ selector: '.glightbox' });
+  </script>
+</body>
+</html>
